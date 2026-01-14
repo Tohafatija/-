@@ -1,0 +1,7 @@
+{
+  "name": "Copy of BabyFood Check – غذاء طفلك",
+  "description": "Smart app to verify baby food safety with instant analysis, traffic-light ratings, and healthy alternatives.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
